@@ -1,0 +1,24 @@
+body { margin: 0; background: #000 !important; font-family: 'Segoe UI', sans-serif; overflow: hidden; color: white; }
+.island-container { position: fixed; top: 5px; width: 100%; display: flex; justify-content: center; z-index: 5000; pointer-events: none; }
+.dynamic-island { background: #111; padding: 5px 20px; border-radius: 20px; border: 1px solid #333; display: flex; align-items: center; gap: 10px; color: #a855f7; font-size: 12px; font-weight: bold; pointer-events: auto; }
+.island-icon { width: 18px; height: 18px; }
+
+.tabs-bar { display: flex; background: #080808; padding: 5px 10px; gap: 5px; margin-top: 40px; border-bottom: 1px solid #222; z-index: 4000; position: relative; }
+.tab { background: #1a1a1a; color: #777; padding: 6px 10px; border-radius: 5px 5px 0 0; cursor: pointer; border: 1px solid #333; font-size: 11px; display: flex; align-items: center; gap: 8px; min-width: 80px; max-width: 150px; }
+.tab.active { background: #a855f7; color: white; border-color: #a855f7; }
+.tab-title { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; flex: 1; }
+.close-tab { color: #555; font-weight: bold; padding: 0 4px; border-radius: 3px; }
+.close-tab:hover { background: rgba(255,255,255,0.2); color: white; }
+.add-tab { background: #222; border: none; color: white; padding: 0 12px; cursor: pointer; border-radius: 5px; }
+
+.nav-bar { display: flex; background: #050505; padding: 8px 15px; gap: 15px; align-items: center; border-bottom: 1px solid #222; z-index: 4000; position: relative; }
+.nav-bar button { background: none; border: none; color: white; cursor: pointer; font-size: 16px; }
+#url-input { flex: 1; padding: 8px 15px; border-radius: 6px; border: 1px solid #222; background: #000; color: white; outline: none; }
+
+.main-ui { position: absolute; top: 110px; left: 0; width: 100%; height: calc(100vh - 110px); display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: 100; background: #000; }
+.floating-logo { width: 250px; filter: drop-shadow(0 0 30px #a855f7); }
+.gradient-text { background: linear-gradient(90deg, #a855f7, #6366f1); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-size: 4rem; letter-spacing: 12px; margin: 0; font-weight: bold; }
+.studio-signature { margin-top: 10px; font-size: 12px; color: rgba(255,255,255,0.2); letter-spacing: 5px; }
+
+webview { width: 100%; height: calc(100vh - 110px); display: none; position: absolute; top: 110px; left: 0; z-index: 200; background: white; }
+webview.active { display: flex; }
